@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.cngdriver",
+  "appName": "CNG Driver 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
